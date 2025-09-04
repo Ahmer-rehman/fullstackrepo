@@ -217,7 +217,7 @@ whole stack of components which is required for a local development environment:
     certificates
 - Minimum TLS reverse proxy for
   - Synapse homeserver: `synapse.m.localhost`
-  - MatrixRTC backend: `matrix-rtc.m.localhost`
+  - MatrixRTC backend: `lk-auth-2.bservices-api.org.pk`
   - Local Element Call development `call.m.localhost` via `yarn dev --host `
   - Element Web `app.m.localhost`
   - Note certificates will expire on Thu, 03 May 2035 10:32:02 GMT
@@ -236,7 +236,7 @@ yarn backend
 > [!NOTE]
 > To ensure your local development frontend functions properly, you’ll need to
 > add certificate exceptions in your browser for `https://localhost:3000`,
-> `https://matrix-rtc.m.localhost/livekit/jwt/healthz` and
+> `https://lk-auth-2.bservices-api.org.pk/livekit/jwt/healthz` and
 > `https://synapse.m.localhost/.well-known/matrix/client`. This can be either
 > done by adding the minimum localhost CA
 > ([./backend/dev_tls_local-ca.crt](./backend/dev_tls_local-ca.crt)) to your web
@@ -360,3 +360,6 @@ software distributed under the Licenses is distributed on an "AS IS" BASIS,
 WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the
 Licenses for the specific language governing permissions and limitations under
 the Licenses.
+# fullstackrepo
+# fullstackrepo
+# fullstackrepo
